@@ -1,0 +1,864 @@
+/* ==========================
+   GOOGLE FONT & RESET
+========================== */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    background:linear-gradient(
+    /* -45deg,
+    #2193b0,
+    #6dd5ed,
+    #4facfe,
+    #00c6ff); */
+     /* 135deg,
+        #0f2027,
+        #203a43,
+        #2c5364
+    ); */
+     135deg,
+        #134e5e,
+        #71b280
+    );
+    background-size:400% 400%;
+
+    animation:gradientMove 12s ease infinite;
+
+    color:#fff;
+
+    min-height:100vh;
+
+}
+
+/* ==========================
+   HEADER
+========================== */
+
+header{
+
+    position:sticky;
+    top:0;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(15px);
+
+    z-index:100;
+
+}
+
+nav{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 8%;
+
+}
+
+nav h2{
+
+    font-size:28px;
+
+    font-weight:600;
+
+}
+
+#themeBtn{
+
+    width:45px;
+
+    height:45px;
+
+    border:none;
+
+    border-radius:50%;
+
+    cursor:pointer;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+#themeBtn:hover{
+
+    transform:rotate(20deg);
+
+}
+
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero{
+
+    text-align:center;
+
+    padding:70px 20px;
+
+}
+
+.hero h1{
+
+    font-size:48px;
+
+    margin-bottom:15px;
+
+}
+
+.hero p{
+
+    font-size:20px;
+
+    opacity:.95;
+
+}
+
+/* ==========================
+   CARD
+========================== */
+
+.card{
+
+    width:90%;
+
+    max-width:900px;
+
+    margin:30px auto;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(15px);
+
+    padding:30px;
+
+    border-radius:20px;
+
+    box-shadow:0 10px 25px rgba(0,0,0,.2);
+
+    animation:fadeUp .7s ease;
+
+}
+
+.card h2{
+
+    margin-bottom:25px;
+
+}
+
+/* ==========================
+   GRID
+========================== */
+
+.grid{
+
+    display:grid;
+
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+
+    gap:20px;
+
+}
+
+/* ==========================
+   INPUTS
+========================== */
+
+input,
+textarea{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    outline:none;
+
+    font-size:16px;
+
+    background:rgba(255,255,255,.25);
+
+    color:#fff;
+
+    transition:.3s;
+
+}
+
+input::placeholder,
+textarea::placeholder{
+
+    color:#f0f0f0;
+
+}
+
+input:focus,
+textarea:focus{
+
+    transform:scale(1.02);
+
+    box-shadow:0 0 15px rgba(255,255,255,.4);
+
+}
+
+textarea{
+
+    resize:none;
+
+}
+
+/* ==========================
+   PACKING SECTION
+========================== */
+
+.packing{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-bottom:20px;
+
+}
+
+.packing button{
+
+    padding:15px 25px;
+
+    border:none;
+
+    border-radius:10px;
+
+    cursor:pointer;
+
+    background:#00c853;
+
+    color:white;
+
+    font-size:16px;
+
+    transition:.3s;
+
+}
+
+.packing button:hover{
+
+    transform:scale(1.05);
+
+    background:#00b248;
+
+}
+
+#packingList{
+
+    list-style:none;
+
+}
+
+#packingList li{
+
+    background:rgba(255,255,255,.2);
+
+    padding:12px;
+
+    border-radius:10px;
+
+    margin-bottom:10px;
+
+}
+
+/* ==========================
+   BUDGET SUMMARY
+========================== */
+
+.card p{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin:12px 0;
+    font-size:18px;
+}
+
+.card span{
+    color:#ffe082;
+    font-weight:700;
+}
+
+/* ==========================
+   BUTTON SECTION
+========================== */
+
+.buttons{
+    width:90%;
+    max-width:900px;
+    margin:30px auto;
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.buttons button{
+
+    padding:15px 35px;
+
+    border:none;
+
+    border-radius:12px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+#saveBtn{
+
+    background:#00c853;
+
+    color:#fff;
+
+}
+
+#saveBtn:hover{
+
+    background:#00b248;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.25);
+
+}
+
+#resetBtn{
+
+    background:#ff9800;
+
+    color:#fff;
+
+}
+
+#resetBtn:hover{
+
+    background:#fb8c00;
+
+    transform:translateY(-4px);
+
+    box-shadow:0 10px 20px rgba(0,0,0,.25);
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    text-align:center;
+
+    padding:25px;
+
+    margin-top:40px;
+
+    background:rgba(255,255,255,.12);
+
+    backdrop-filter:blur(12px);
+
+}
+
+/* ==========================
+   DARK MODE
+========================== */
+
+body.dark{
+
+    background:#121212;
+
+    color:#fff;
+
+}
+
+body.dark header{
+
+    background:#1f1f1f;
+
+}
+
+body.dark .card{
+
+    background:#232323;
+
+}
+
+body.dark input,
+body.dark textarea{
+
+    background:#333;
+
+    color:#fff;
+
+}
+
+body.dark input::placeholder,
+body.dark textarea::placeholder{
+
+    color:#ccc;
+
+}
+
+body.dark footer{
+
+    background:#1f1f1f;
+
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ffffff80;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+/* ==========================
+   ANIMATIONS
+========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes gradientMove{
+
+    0%{
+
+        background-position:0% 50%;
+
+    }
+
+    50%{
+
+        background-position:100% 50%;
+
+    }
+
+    100%{
+
+        background-position:0% 50%;
+
+    }
+
+}
+
+.card:hover{
+
+    transform:translateY(-5px);
+
+    transition:.3s;
+
+}
+
+/* ==========================
+   RESPONSIVE DESIGN
+========================== */
+
+@media(max-width:768px){
+
+    nav{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+    .hero h1{
+
+        font-size:34px;
+
+    }
+
+    .hero p{
+
+        font-size:17px;
+
+    }
+
+    .packing{
+
+        flex-direction:column;
+
+    }
+
+    .buttons{
+
+        flex-direction:column;
+
+    }
+
+    .buttons button{
+
+        width:100%;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .hero{
+
+        padding:50px 15px;
+
+    }
+
+    .hero h1{
+
+        font-size:28px;
+
+    }
+
+    nav h2{
+
+        font-size:22px;
+
+    }
+
+    .card{
+
+        width:95%;
+
+        padding:20px;
+
+    }
+
+    input,
+    textarea{
+
+        padding:12px;
+
+        font-size:15px;
+
+    }
+
+}
+
+/* ==========================
+   FLOAT ANIMATION
+========================== */
+
+.card{
+    animation: floatCard 5s ease-in-out infinite;
+}
+
+@keyframes floatCard{
+
+    0%{
+        transform: translateY(0);
+    }
+
+    50%{
+        transform: translateY(-8px);
+    }
+
+    100%{
+        transform: translateY(0);
+    }
+
+}
+
+/* ==========================
+   HOVER EFFECT
+========================== */
+
+.card:hover{
+
+    transform: translateY(-10px);
+
+    box-shadow:0 15px 35px rgba(0,0,0,.3);
+
+}
+
+/* ==========================
+   BUTTON HOVER
+========================== */
+
+button{
+
+    transition:.3s ease;
+
+}
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+button:active{
+
+    transform:scale(.95);
+
+}
+
+/* ==========================
+   FADE ANIMATION
+========================== */
+
+@keyframes fadeUp{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+.card{
+
+    animation:fadeUp .8s ease;
+
+}
+
+/* ==========================
+   DARK MODE
+========================== */
+
+body.dark{
+
+    background:#111827;
+
+}
+
+body.dark header{
+
+    background:#1f2937;
+
+}
+
+body.dark .card{
+
+    background:rgba(31,41,55,.9);
+
+}
+
+body.dark input,
+body.dark textarea{
+
+    background:#374151;
+
+    color:#fff;
+
+}
+
+body.dark input::placeholder,
+body.dark textarea::placeholder{
+
+    color:#d1d5db;
+
+}
+
+body.dark footer{
+
+    background:#1f2937;
+
+}
+
+/* ==========================
+   FOOTER
+========================== */
+
+footer{
+
+    text-align:center;
+
+    padding:25px;
+
+    margin-top:40px;
+
+    background:rgba(255,255,255,.15);
+
+    backdrop-filter:blur(10px);
+
+}
+
+/* ==========================
+   SCROLLBAR
+========================== */
+
+::-webkit-scrollbar{
+
+    width:8px;
+
+}
+
+::-webkit-scrollbar-thumb{
+
+    background:#ffffff80;
+
+    border-radius:10px;
+
+}
+
+::-webkit-scrollbar-track{
+
+    background:transparent;
+
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    nav{
+
+        flex-direction:column;
+
+        gap:15px;
+
+    }
+
+    .hero h1{
+
+        font-size:36px;
+
+    }
+
+    .hero p{
+
+        font-size:16px;
+
+    }
+
+    .packing{
+
+        flex-direction:column;
+
+    }
+
+    .buttons{
+
+        flex-direction:column;
+
+    }
+
+    .buttons button{
+
+        width:100%;
+
+    }
+
+}
+
+@media(max-width:480px){
+
+    .hero{
+
+        padding:50px 20px;
+
+    }
+
+    .hero h1{
+
+        font-size:28px;
+
+    }
+
+    .card{
+
+        width:95%;
+
+        padding:20px;
+
+    }
+
+    nav h2{
+
+        font-size:22px;
+
+    }
+
+    input,
+    textarea{
+
+        font-size:15px;
+
+        padding:12px;
+
+    }
+
+}
+
+.grid label{
+    display:block;
+    margin-bottom:8px;
+    font-size:14px;
+    font-weight:500;
+    color:#fff;
+}

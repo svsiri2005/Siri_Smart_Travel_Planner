@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Travel Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+<header>
+
+    <nav>
+
+        <h2>
+            <i class="fa-solid fa-plane"></i>
+            Smart Travel Planner
+        </h2>
+
+        <button id="themeBtn">
+            🌙
+        </button>
+
+    </nav>
+
+</header>
+
+<!-- Hero -->
+
+<section class="hero">
+
+    <h1>Plan Your Dream Journey ✈️</h1>
+
+    <p>
+        Organize your trips, budget, packing list and itinerary in one place.
+    </p>
+
+</section>
+
+<!-- Trip Details -->
+
+<section class="card">
+
+    <h2>
+        <i class="fa-solid fa-location-dot"></i>
+        Trip Details
+    </h2>
+
+    <div class="grid">
+
+        <input
+        type="text"
+        id="destination"
+        placeholder="Destination">
+
+        <input
+        type="text"
+        id="country"
+        placeholder="Country">
+
+        <div>
+            <label for="startDate">Start Date</label>
+            <input
+            type="date"
+            id="startDate">
+        </div>
+
+        <div>
+            <label for="endDate">End Date</label>
+            <input
+            type="date"
+            id="endDate">
+        </div>
+
+    </div>
+
+</section>
+
+<!-- Budget -->
+
+<section class="card">
+
+    <h2>
+        <i class="fa-solid fa-wallet"></i>
+        Budget Planner
+    </h2>
+
+    <div class="grid">
+
+        <input
+        type="number"
+        id="budget"
+        placeholder="Total Budget">
+
+        <input
+        type="number"
+        id="transport"
+        placeholder="Transport">
+
+        <input
+        type="number"
+        id="hotel"
+        placeholder="Hotel">
+
+        <input
+        type="number"
+        id="food"
+        placeholder="Food">
+
+        <input
+        type="number"
+        id="others"
+        placeholder="Other Expenses">
+
+    </div>
+
+</section>
+
+<!-- Packing -->
+
+<section class="card">
+
+    <h2>
+        <i class="fa-solid fa-suitcase"></i>
+        Packing Checklist
+    </h2>
+
+    <div class="packing">
+
+        <input
+        type="text"
+        id="packingInput"
+        placeholder="Add Item">
+
+        <button id="addPacking">
+            Add
+        </button>
+
+    </div>
+
+    <ul id="packingList"></ul>
+
+</section>
+
+<!-- Itinerary -->
+
+<section class="card">
+
+    <h2>
+        <i class="fa-solid fa-calendar-days"></i>
+        Daily Itinerary
+    </h2>
+
+    <textarea
+    id="itinerary"
+    rows="6"
+    placeholder="Plan your daily activities..."></textarea>
+
+</section>
+
+<!-- Notes -->
+
+<section class="card">
+
+    <h2>
+        <i class="fa-solid fa-note-sticky"></i>
+        Travel Notes
+    </h2>
+
+    <textarea
+    id="notes"
+    rows="5"
+    placeholder="Important notes..."></textarea>
+
+</section>
+
+<!-- Summary -->
+
+<section class="card">
+
+    <h2>
+        <i class="fa-solid fa-chart-pie"></i>
+        Budget Summary
+    </h2>
+
+    <p>Total Budget :
+        <span id="totalBudget">₹0</span>
+    </p>
+
+    <p>Total Expenses :
+        <span id="totalExpense">₹0</span>
+    </p>
+
+    <p>Remaining Budget :
+        <span id="remainingBudget">₹0</span>
+    </p>
+
+</section>
+
+<!-- Buttons -->
+
+<section class="buttons">
+
+    <button id="saveBtn">
+        Save Trip
+    </button>
+
+    <button id="printBtn">
+         🖨 Print Report
+    </button>
+
+    <button id="resetBtn">
+        Reset
+    </button>
+
+</section>
+
+<footer>
+
+    <p>
+        Made with ❤️ using HTML, CSS & JavaScript
+    </p>
+
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
